@@ -1,0 +1,30 @@
+# Archivos compilados
+*.class
+
+# Carpeta build (NetBeans / IntelliJ)
+build/
+dist/
+
+# Archivos temporales
+*.log
+
+# Configuración del IDE
+.nb-gradle/
+.idea/
+*.iml
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+.vscode/
+bin/
+
+*.jar
+*.war
+*.zip
+*.tar.gz
+*.rar
+*.exe
+*.dll
+*.so
